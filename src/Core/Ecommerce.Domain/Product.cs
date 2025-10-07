@@ -17,4 +17,7 @@ public class Product : BaseDomainModel
     public int Stock { get; set; }
     public ProductStatus Status { get; set; } = ProductStatus.Active;
     public int CategoryId { get; set; }
+    public virtual Category? Category { get; set; }
+    public virtual ICollection<Review>? Reviews { get; set; }
+    public virtual ICollection<Image>? Images { get; set; }
 }
